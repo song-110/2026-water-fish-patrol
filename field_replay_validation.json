@@ -1,0 +1,105 @@
+{
+  "images": 943,
+  "synchronous_and_worker_identical": true,
+  "counters": {
+    "images": 943,
+    "strip_valid": 936,
+    "stage:classified": 935,
+    "other/color_evidence_other": 361,
+    "unknown/color_evidence_conflict": 550,
+    "unknown/edge_without_core_gap": 1490,
+    "black/color_evidence_black": 1857,
+    "unknown/unbounded_or_bent_lane": 643,
+    "unknown/insufficient_pixels": 187,
+    "stage:strip_lost": 7,
+    "stage:no_dark_candidate": 1
+  },
+  "simulated_buzzer_events": [
+    {
+      "image": 209,
+      "id": 191,
+      "box": [
+        124,
+        192,
+        13,
+        2
+      ]
+    },
+    {
+      "image": 251,
+      "id": 201,
+      "box": [
+        129,
+        174,
+        17,
+        14
+      ]
+    },
+    {
+      "image": 303,
+      "id": 241,
+      "box": [
+        137,
+        176,
+        17,
+        14
+      ]
+    },
+    {
+      "image": 444,
+      "id": 337,
+      "box": [
+        199,
+        176,
+        15,
+        12
+      ]
+    },
+    {
+      "image": 529,
+      "id": 381,
+      "box": [
+        201,
+        178,
+        13,
+        6
+      ]
+    },
+    {
+      "image": 676,
+      "id": 472,
+      "box": [
+        206,
+        185,
+        7,
+        6
+      ]
+    },
+    {
+      "image": 745,
+      "id": 549,
+      "box": [
+        161,
+        175,
+        13,
+        11
+      ]
+    },
+    {
+      "image": 826,
+      "id": 581,
+      "box": [
+        137,
+        231,
+        7,
+        6
+      ]
+    }
+  ],
+  "identities": 699,
+  "submitted": 943,
+  "worked": 943,
+  "replaced": 0,
+  "elapsed_seconds": 14.277340499989805,
+  "scope": "JPEG replay with a completion barrier per submitted image; compares algorithm state, not real-time scheduling or hardware throughput. Assumes source at 20fps and simulated 0.75s buzzer. No independent physical target/color ground truth; event count is not detection accuracy."
+}

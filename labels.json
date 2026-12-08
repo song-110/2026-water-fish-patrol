@@ -1,0 +1,275 @@
+[
+  {
+    "id": "A01",
+    "file": "samples/A01.png",
+    "box": [
+      28,
+      25,
+      24,
+      24
+    ],
+    "class_name": "black_disc",
+    "sha256": "c2587a793c59a86f568c0be8f9433c57a70d01dc4a70e66dcb4dd91c2e45bb52",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "A02",
+    "file": "samples/A02.png",
+    "box": [
+      35,
+      24,
+      25,
+      27
+    ],
+    "class_name": "black_disc",
+    "sha256": "8e2016142b7f58497033db1a8a7e22288ee802996ca80b295ad2be89be7dd0f8",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "A03",
+    "file": "samples/A03.png",
+    "box": [
+      15,
+      17,
+      26,
+      27
+    ],
+    "class_name": "black_disc",
+    "sha256": "9c1c34939bb7c05771e34d42ddfd7c852a1b443272d9af022e58dfe9a3c6bc1d",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "A04",
+    "file": "samples/A04.png",
+    "box": [
+      9,
+      20,
+      30,
+      25
+    ],
+    "class_name": "other_disc",
+    "sha256": "0aa4ffd79d0391433d867912e6cf9037817957dcbc4143b75e32cac533d6d0f8",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "A05",
+    "file": "samples/A05.png",
+    "box": [
+      13,
+      22,
+      26,
+      24
+    ],
+    "class_name": "other_disc",
+    "sha256": "af2fb9841056ed5639fd2efab335ab9bc4d7b2a4e6e6c57853a5a43f1dfb50bd",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "A06",
+    "file": "samples/A06.png",
+    "box": [
+      12,
+      21,
+      28,
+      25
+    ],
+    "class_name": "other_disc",
+    "sha256": "ea208a220ee07cb6d4c650e0afef03d5e5aac16552a815c98e00f83a38ae18c3",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B01",
+    "file": "samples/B01.png",
+    "box": [
+      34,
+      39,
+      62,
+      58
+    ],
+    "class_name": "black_disc",
+    "sha256": "0d536d7b2a5a674d7f062a6e019b3506a4f4f93c1b2973ec4fb5942d8bf7e50d",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B02",
+    "file": "samples/B02.png",
+    "box": [
+      20,
+      72,
+      66,
+      43
+    ],
+    "class_name": "black_disc",
+    "sha256": "71958133e97f49c2fdf0f348a50980ff7093e7c707efa3bcff3ebbfb4e2ed7e6",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B03",
+    "file": "samples/B03.png",
+    "box": [
+      17,
+      14,
+      53,
+      40
+    ],
+    "class_name": "black_disc",
+    "sha256": "5bc9a13e55ebb67d2ba2b28b063849ac03b25df59cc1f705fb81d32358eac394",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B04",
+    "file": "samples/B04.png",
+    "box": [
+      24,
+      43,
+      51,
+      45
+    ],
+    "class_name": "black_disc",
+    "sha256": "8af495328bd785c55e4753136e111e32cf2a11265466803960ff5876c0ea9576",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B05",
+    "file": "samples/B05.png",
+    "box": [
+      16,
+      39,
+      59,
+      56
+    ],
+    "class_name": "black_disc",
+    "sha256": "a2457535f810679475f323537834f4c9a33891a3df410bb3fdd8f59c1dd716c7",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B06",
+    "file": "samples/B06.png",
+    "box": [
+      17,
+      28,
+      63,
+      42
+    ],
+    "class_name": "black_disc",
+    "sha256": "f5310bfefa1dfaa6beb1a2a00e76f034b554307630271d24029495aa21e2ac55",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B07",
+    "file": "samples/B07.png",
+    "box": [
+      105,
+      97,
+      67,
+      59
+    ],
+    "class_name": "black_disc",
+    "sha256": "296c623bf757bd5eebb1376eea27a3edc9f7fe5f8fdf83ef70ae2e833d252109",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B08",
+    "file": "samples/B08.png",
+    "box": [
+      11,
+      17,
+      42,
+      40
+    ],
+    "class_name": "black_disc",
+    "sha256": "7726aac4491b484074d18f21e49325a5009f3c007dbab76dc1402dabab14627c",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B09",
+    "file": "samples/B09.png",
+    "box": [
+      20,
+      24,
+      48,
+      33
+    ],
+    "class_name": "black_disc",
+    "sha256": "bfb378c813b2c3824c5f6f6e819c114a1bf19ef8b25dd10277703d4332573544",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B10",
+    "file": "samples/B10.png",
+    "box": [
+      58,
+      75,
+      60,
+      53
+    ],
+    "class_name": "black_disc",
+    "sha256": "e6c26908bb07e2701dfd03ebf88b8eb8446c6592669edc8215648fbaf5df0f73",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B11",
+    "file": "samples/B11.png",
+    "box": [
+      29,
+      34,
+      78,
+      70
+    ],
+    "class_name": "other_disc",
+    "sha256": "46734488753cbbdb7a739d48dccfc5fcd83280c1f1e2a022751cbc46427d74e2",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B12",
+    "file": "samples/B12.png",
+    "box": [
+      46,
+      50,
+      80,
+      80
+    ],
+    "class_name": "other_disc",
+    "sha256": "5eaaa6804bac98726807ff5ffcd79404a63f2f273a7fca93216f957c315a38b3",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B13",
+    "file": "samples/B13.png",
+    "box": [
+      32,
+      39,
+      70,
+      69
+    ],
+    "class_name": "other_disc",
+    "sha256": "b2b77d09cdb0f76bd75a369cd512bfcc5f4b01150bb873848129a8005fe14111",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B14",
+    "file": "samples/B14.png",
+    "box": [
+      29,
+      28,
+      78,
+      64
+    ],
+    "class_name": "other_disc",
+    "sha256": "7e4988986b71383d86ef1505e19052a525794c0f02c0a2933728d9f0e4fde88d",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  },
+  {
+    "id": "B15",
+    "file": "samples/B15.png",
+    "box": [
+      12,
+      43,
+      180,
+      191
+    ],
+    "class_name": "bend",
+    "sha256": "fc2aeb4bfe8d5eee28c67099cb8f805e14b0c8fd2595f18c64c89d29896c5602",
+    "roi_annotation": "Manually localized for sample analysis only; not an automatic detector."
+  }
+]

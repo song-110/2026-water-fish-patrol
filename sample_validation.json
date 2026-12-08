@@ -1,0 +1,513 @@
+{
+  "scope": "Only the 21 original attachments in this conversation; manually located ROIs.",
+  "results": [
+    {
+      "id": "A01",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 0.4535864978902953,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.8461538461538461,
+        "black_share": 0.8372093023255814,
+        "other_share": 0.14418604651162792,
+        "valid_pixels": 215,
+        "usable_fraction": 0.680379746835443
+      },
+      "final": {
+        "label": "black",
+        "quality": 0.4535864978902953,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.8461538461538461,
+        "black_share": 0.8372093023255814,
+        "other_share": 0.14418604651162792,
+        "valid_pixels": 215,
+        "usable_fraction": 0.680379746835443
+      }
+    },
+    {
+      "id": "A02",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 0.8453333333333334,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5526315789473685,
+        "black_share": 0.7413249211356467,
+        "other_share": 0.2334384858044164,
+        "valid_pixels": 317,
+        "usable_fraction": 0.8453333333333334
+      },
+      "final": {
+        "label": "black",
+        "quality": 0.8453333333333334,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5526315789473685,
+        "black_share": 0.7413249211356467,
+        "other_share": 0.2334384858044164,
+        "valid_pixels": 317,
+        "usable_fraction": 0.8453333333333334
+      }
+    },
+    {
+      "id": "A03",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 0.8492462311557789,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.527046783625731,
+        "black_share": 0.849112426035503,
+        "other_share": 0.11242603550295859,
+        "valid_pixels": 338,
+        "usable_fraction": 0.8492462311557789
+      },
+      "final": {
+        "label": "black",
+        "quality": 0.8492462311557789,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.527046783625731,
+        "black_share": 0.849112426035503,
+        "other_share": 0.11242603550295859,
+        "valid_pixels": 338,
+        "usable_fraction": 0.8492462311557789
+      }
+    },
+    {
+      "id": "A04",
+      "expected": "other_disc",
+      "color": {
+        "label": "other",
+        "quality": 1.0,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.0,
+        "black_share": 0.0,
+        "other_share": 0.9975845410628019,
+        "valid_pixels": 414,
+        "usable_fraction": 1.0
+      },
+      "final": {
+        "label": "other",
+        "quality": 1.0,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.0,
+        "black_share": 0.0,
+        "other_share": 0.9975845410628019,
+        "valid_pixels": 414,
+        "usable_fraction": 1.0
+      }
+    },
+    {
+      "id": "A05",
+      "expected": "other_disc",
+      "color": {
+        "label": "other",
+        "quality": 0.8994252873563219,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.0,
+        "black_share": 0.0,
+        "other_share": 0.952076677316294,
+        "valid_pixels": 313,
+        "usable_fraction": 0.8994252873563219
+      },
+      "final": {
+        "label": "other",
+        "quality": 0.8994252873563219,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.0,
+        "black_share": 0.0,
+        "other_share": 0.952076677316294,
+        "valid_pixels": 313,
+        "usable_fraction": 0.8994252873563219
+      }
+    },
+    {
+      "id": "A06",
+      "expected": "other_disc",
+      "color": {
+        "label": "other",
+        "quality": 1.0,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": -0.17647058823529413,
+        "black_share": 0.0,
+        "other_share": 1.0,
+        "valid_pixels": 396,
+        "usable_fraction": 1.0
+      },
+      "final": {
+        "label": "other",
+        "quality": 1.0,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": -0.17647058823529413,
+        "black_share": 0.0,
+        "other_share": 1.0,
+        "valid_pixels": 396,
+        "usable_fraction": 1.0
+      }
+    },
+    {
+      "id": "B01",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5151515151515151,
+        "black_share": 0.8782696177062375,
+        "other_share": 0.0,
+        "valid_pixels": 1988,
+        "usable_fraction": 1.0
+      },
+      "final": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5151515151515151,
+        "black_share": 0.8782696177062375,
+        "other_share": 0.0,
+        "valid_pixels": 1988,
+        "usable_fraction": 1.0
+      }
+    },
+    {
+      "id": "B02",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 0.9873096446700508,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.56,
+        "black_share": 0.8913881748071979,
+        "other_share": 0.0,
+        "valid_pixels": 1556,
+        "usable_fraction": 0.9873096446700508
+      },
+      "final": {
+        "label": "black",
+        "quality": 0.9873096446700508,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.56,
+        "black_share": 0.8913881748071979,
+        "other_share": 0.0,
+        "valid_pixels": 1556,
+        "usable_fraction": 0.9873096446700508
+      }
+    },
+    {
+      "id": "B03",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5490196078431373,
+        "black_share": 0.8625632377740303,
+        "other_share": 0.0,
+        "valid_pixels": 1186,
+        "usable_fraction": 1.0
+      },
+      "final": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5490196078431373,
+        "black_share": 0.8625632377740303,
+        "other_share": 0.0,
+        "valid_pixels": 1186,
+        "usable_fraction": 1.0
+      }
+    },
+    {
+      "id": "B04",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 0.9614476789929189,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5789473684210527,
+        "black_share": 0.9607201309328969,
+        "other_share": 0.0,
+        "valid_pixels": 1222,
+        "usable_fraction": 0.9614476789929189
+      },
+      "final": {
+        "label": "black",
+        "quality": 0.9614476789929189,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5789473684210527,
+        "black_share": 0.9607201309328969,
+        "other_share": 0.0,
+        "valid_pixels": 1222,
+        "usable_fraction": 0.9614476789929189
+      }
+    },
+    {
+      "id": "B05",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5714285714285714,
+        "black_share": 1.0,
+        "other_share": 0.0,
+        "valid_pixels": 1832,
+        "usable_fraction": 1.0
+      },
+      "final": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5714285714285714,
+        "black_share": 1.0,
+        "other_share": 0.0,
+        "valid_pixels": 1832,
+        "usable_fraction": 1.0
+      }
+    },
+    {
+      "id": "B06",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5,
+        "black_share": 0.9200542005420054,
+        "other_share": 0.0020325203252032522,
+        "valid_pixels": 1476,
+        "usable_fraction": 1.0
+      },
+      "final": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5,
+        "black_share": 0.9200542005420054,
+        "other_share": 0.0020325203252032522,
+        "valid_pixels": 1476,
+        "usable_fraction": 1.0
+      }
+    },
+    {
+      "id": "B07",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 0.9643672910004568,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.56,
+        "black_share": 0.8649928943628612,
+        "other_share": 0.0,
+        "valid_pixels": 2111,
+        "usable_fraction": 0.9643672910004568
+      },
+      "final": {
+        "label": "black",
+        "quality": 0.9643672910004568,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.56,
+        "black_share": 0.8649928943628612,
+        "other_share": 0.0,
+        "valid_pixels": 2111,
+        "usable_fraction": 0.9643672910004568
+      }
+    },
+    {
+      "id": "B08",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5833333333333334,
+        "black_share": 1.0,
+        "other_share": 0.0,
+        "valid_pixels": 936,
+        "usable_fraction": 1.0
+      },
+      "final": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5833333333333334,
+        "black_share": 1.0,
+        "other_share": 0.0,
+        "valid_pixels": 936,
+        "usable_fraction": 1.0
+      }
+    },
+    {
+      "id": "B09",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5925925925925926,
+        "black_share": 0.9873271889400922,
+        "other_share": 0.0,
+        "valid_pixels": 868,
+        "usable_fraction": 1.0
+      },
+      "final": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5925925925925926,
+        "black_share": 0.9873271889400922,
+        "other_share": 0.0,
+        "valid_pixels": 868,
+        "usable_fraction": 1.0
+      }
+    },
+    {
+      "id": "B10",
+      "expected": "black_disc",
+      "color": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5,
+        "black_share": 0.8067796610169492,
+        "other_share": 0.0005649717514124294,
+        "valid_pixels": 1770,
+        "usable_fraction": 1.0
+      },
+      "final": {
+        "label": "black",
+        "quality": 1.0,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.5,
+        "black_share": 0.8067796610169492,
+        "other_share": 0.0005649717514124294,
+        "valid_pixels": 1770,
+        "usable_fraction": 1.0
+      }
+    },
+    {
+      "id": "B11",
+      "expected": "other_disc",
+      "color": {
+        "label": "other",
+        "quality": 0.9917218543046358,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.08333333333333333,
+        "black_share": 0.0,
+        "other_share": 0.9986644407345576,
+        "valid_pixels": 2995,
+        "usable_fraction": 0.9917218543046358
+      },
+      "final": {
+        "label": "other",
+        "quality": 0.9917218543046358,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.08333333333333333,
+        "black_share": 0.0,
+        "other_share": 0.9986644407345576,
+        "valid_pixels": 2995,
+        "usable_fraction": 0.9917218543046358
+      }
+    },
+    {
+      "id": "B12",
+      "expected": "other_disc",
+      "color": {
+        "label": "other",
+        "quality": 0.9601123595505618,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.21739130434782608,
+        "black_share": 0.029256875365710942,
+        "other_share": 0.8306026916325336,
+        "valid_pixels": 3418,
+        "usable_fraction": 0.9601123595505618
+      },
+      "final": {
+        "label": "other",
+        "quality": 0.9601123595505618,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.21739130434782608,
+        "black_share": 0.029256875365710942,
+        "other_share": 0.8306026916325336,
+        "valid_pixels": 3418,
+        "usable_fraction": 0.9601123595505618
+      }
+    },
+    {
+      "id": "B13",
+      "expected": "other_disc",
+      "color": {
+        "label": "other",
+        "quality": 0.9681647940074907,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.23076923076923078,
+        "black_share": 0.0038684719535783366,
+        "other_share": 0.7709864603481624,
+        "valid_pixels": 2585,
+        "usable_fraction": 0.9681647940074907
+      },
+      "final": {
+        "label": "other",
+        "quality": 0.9681647940074907,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.23076923076923078,
+        "black_share": 0.0038684719535783366,
+        "other_share": 0.7709864603481624,
+        "valid_pixels": 2585,
+        "usable_fraction": 0.9681647940074907
+      }
+    },
+    {
+      "id": "B14",
+      "expected": "other_disc",
+      "color": {
+        "label": "other",
+        "quality": 0.9895382395382395,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.2,
+        "black_share": 0.01093693036820999,
+        "other_share": 0.9074006562158221,
+        "valid_pixels": 2743,
+        "usable_fraction": 0.9895382395382395
+      },
+      "final": {
+        "label": "other",
+        "quality": 0.9895382395382395,
+        "reason": "rgb_other_evidence",
+        "rgb_gr": 0.2,
+        "black_share": 0.01093693036820999,
+        "other_share": 0.9074006562158221,
+        "valid_pixels": 2743,
+        "usable_fraction": 0.9895382395382395
+      }
+    },
+    {
+      "id": "B15",
+      "expected": "bend",
+      "color": {
+        "label": "black",
+        "quality": 0.5722980062959077,
+        "reason": "rgb_black_evidence",
+        "rgb_gr": 0.463768115942029,
+        "black_share": 0.6223872387238724,
+        "other_share": 0.0003667033370003667,
+        "valid_pixels": 10908,
+        "usable_fraction": 0.5722980062959077
+      },
+      "final": {
+        "label": "unknown",
+        "quality": 0.0,
+        "reason": "unbounded_or_bent_lane"
+      }
+    }
+  ],
+  "black_pass": 13,
+  "other_color_correct": 7,
+  "nonblack_accepted": 0,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "board_model": null,
+  "pi4_measured": false,
+  "median_ms_per_manual_roi": 0.20494761904609776,
+  "p95_ms_per_manual_roi": 0.23477785714151517,
+  "limitations": "Calibration playback, not independent field accuracy. ROI timings exclude camera, automatic target localization, tracking, file I/O and motion control. Optical improvements need physical installation."
+}
