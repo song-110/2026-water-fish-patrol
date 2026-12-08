@@ -7,3 +7,4 @@
 *.xml text eol=lf
 *.png binary
 *.mp3 binary
+*.mp4 binary
